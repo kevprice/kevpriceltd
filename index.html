@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Kev Price - Personal Projects and Portfolio">
+    <meta name="theme-color" content="#07070c">
     <title>Kev Price - Personal Homepage</title>
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +14,7 @@
         <div class="nav-container">
             <a href="index.html" class="nav-brand">Kev Price</a>
             <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="terms.html">Terms of Service</a></li>
                 <li><a href="privacy.html">Privacy Policy</a></li>
             </ul>
@@ -20,37 +22,268 @@
     </nav>
 
     <main class="container">
+        <!-- Hero -->
         <section class="hero">
-            <h1>Welcome to Kev Price's Personal Homepage</h1>
-            <p class="subtitle">Developer | Creator | Building interactive web projects</p>
-        </section>
+            <div>
+                <span class="status-pill rise"><span class="dot" aria-hidden="true"></span>Kev Price Ltd &middot; Independent software, UK</span>
+                <h1 class="rise rise-2">Building <span class="gradient-text">interactive</span> things people actually use.</h1>
+                <p class="subtitle rise rise-3">I'm Kev Price, a developer and creator making data-driven simulations, multiplayer web games and Discord bots for online communities.</p>
+                <div class="hero-actions rise rise-4">
+                    <a href="#projects" class="button button-primary">View projects <span class="arrow" aria-hidden="true">&rarr;</span></a>
+                    <a href="https://discord.gg/RhmXqun9Vp" class="button button-secondary" target="_blank" rel="noopener noreferrer">Get in touch</a>
+                </div>
+                <ul class="hero-meta rise rise-5">
+                    <li>Simulations</li>
+                    <li>Web games</li>
+                    <li>Discord bots</li>
+                </ul>
+            </div>
 
-        <section class="projects">
-            <h2>Personal Projects</h2>
-            <div class="project-grid">
-                <div class="project-card">
-                    <h3><a href="https://kevprice.github.io/fiscal-simulation-uk/" target="_blank" rel="noopener noreferrer">Fiscal Simulation UK</a></h3>
-                    <p>A fiscal simulator based on historical UK data where you can change tax rates, edit department budgets, and see the resulting impact on the country.</p>
+            <div class="hero-visual rise rise-3" aria-hidden="true">
+                <div class="window window-a">
+                    <div class="window-bar"><i></i><i></i><i></i><span>fiscal-simulation-uk</span></div>
+                    <svg viewBox="0 0 320 170">
+                        <defs>
+                            <linearGradient id="hb" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#60a5fa"/>
+                                <stop offset="1" stop-color="#3b82f6" stop-opacity="0.25"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="18" y="26" fill="#a6a6b8" font-family="ui-monospace,monospace" font-size="9">PUBLIC SPENDING · £bn</text>
+                        <text x="18" y="48" fill="#f4f4f7" font-family="system-ui,sans-serif" font-size="20" font-weight="700">1,189.4</text>
+                        <text x="96" y="48" fill="#a3e635" font-family="ui-monospace,monospace" font-size="10">+2.1%</text>
+                        <g stroke="rgba(255,255,255,0.06)">
+                            <line x1="18" y1="80" x2="302" y2="80"/><line x1="18" y1="110" x2="302" y2="110"/><line x1="18" y1="140" x2="302" y2="140"/>
+                        </g>
+                        <g fill="url(#hb)">
+                            <rect x="22" y="112" width="18" height="40" rx="3"/><rect x="48" y="102" width="18" height="50" rx="3"/>
+                            <rect x="74" y="108" width="18" height="44" rx="3"/><rect x="100" y="92" width="18" height="60" rx="3"/>
+                            <rect x="126" y="98" width="18" height="54" rx="3"/><rect x="152" y="84" width="18" height="68" rx="3"/>
+                            <rect x="178" y="90" width="18" height="62" rx="3"/><rect x="204" y="76" width="18" height="76" rx="3"/>
+                            <rect x="230" y="82" width="18" height="70" rx="3"/><rect x="256" y="68" width="18" height="84" rx="3"/>
+                            <rect x="282" y="72" width="18" height="80" rx="3"/>
+                        </g>
+                        <polyline points="31,104 57,98 83,100 109,86 135,90 161,78 187,82 213,70 239,74 265,60 291,64" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linejoin="round"/>
+                        <circle cx="291" cy="64" r="4" fill="#22d3ee"/>
+                    </svg>
                 </div>
-                <div class="project-card">
-                    <h3><a href="https://nounthewiser.kevprice.com/" target="_blank" rel="noopener noreferrer">Noun The Wiser</a></h3>
-                    <p>A multiplayer word game where players take turns giving clues to a secret noun. Each clue gets a closeness score, so you have to get close enough to open the guessing without giving it away.</p>
+                <div class="window window-b">
+                    <div class="window-bar"><i></i><i></i><i></i><span>noun-the-wiser</span></div>
+                    <svg viewBox="0 0 260 130">
+                        <text x="16" y="24" fill="#a6a6b8" font-family="ui-monospace,monospace" font-size="9">CLUE</text>
+                        <rect x="16" y="32" width="70" height="24" rx="12" fill="rgba(236,72,153,0.18)" stroke="rgba(236,72,153,0.5)"/>
+                        <text x="51" y="48" text-anchor="middle" fill="#fbcfe8" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Elton</text>
+                        <text x="100" y="48" fill="#a6a6b8" font-family="ui-monospace,monospace" font-size="9">closeness</text>
+                        <rect x="152" y="40" width="92" height="8" rx="4" fill="rgba(255,255,255,0.08)"/>
+                        <rect x="152" y="40" width="72" height="8" rx="4" fill="#ec4899"/>
+                        <g font-family="system-ui,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#f4f4f7">
+                            <rect x="16" y="74" width="38" height="40" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/><text x="35" y="100">?</text>
+                            <rect x="62" y="74" width="38" height="40" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/><text x="81" y="100">?</text>
+                            <rect x="108" y="74" width="38" height="40" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/><text x="127" y="100">?</text>
+                            <rect x="154" y="74" width="38" height="40" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/><text x="173" y="100">?</text>
+                            <rect x="200" y="74" width="38" height="40" rx="8" fill="rgba(236,72,153,0.2)" stroke="rgba(236,72,153,0.6)"/><text x="219" y="100">?</text>
+                        </g>
+                    </svg>
                 </div>
-                <div class="project-card">
-                    <h3>Discord Bots</h3>
-                    <p>Various Discord bots and utilities for community management and engagement.</p>
-                    <ul>
-                        <li><a href="https://discord.com/discovery/applications/1575983949828587551" target="_blank" rel="noopener noreferrer">V20 VTM Chronicle Manager</a>: set allowed rule books, sects, clans, merits and flaws, keep character sheets in Discord, generate NPCs and manage combat.</li>
-                        <li><a href="https://discord.com/discovery/applications/1515406224966025417" target="_blank" rel="noopener noreferrer">VTM-Cobweb</a>: anonymous Malkavian Cobweb chat for V20 games, with a moderation queue for Storytellers.</li>
-                    </ul>
+                <div class="window window-c">
+                    <div class="window-bar"><i></i><i></i><i></i><span>#chronicle</span></div>
+                    <svg viewBox="0 0 240 110">
+                        <circle cx="26" cy="30" r="12" fill="#8b5cf6"/>
+                        <text x="46" y="27" fill="#f4f4f7" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Chronicle Manager</text>
+                        <rect x="152" y="18" width="26" height="12" rx="3" fill="#5865f2"/>
+                        <text x="165" y="27" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="7" font-weight="700">APP</text>
+                        <text x="46" y="42" fill="#a6a6b8" font-family="ui-monospace,monospace" font-size="9">/sheet show</text>
+                        <rect x="46" y="52" width="178" height="46" rx="6" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+                        <rect x="46" y="52" width="3" height="46" fill="#8b5cf6"/>
+                        <g font-family="system-ui,sans-serif" font-size="9" fill="#a6a6b8">
+                            <text x="58" y="70">Strength</text><text x="58" y="88">Wits</text>
+                        </g>
+                        <g fill="#8b5cf6">
+                            <circle cx="140" cy="67" r="4"/><circle cx="152" cy="67" r="4"/><circle cx="164" cy="67" r="4"/>
+                            <circle cx="140" cy="85" r="4"/><circle cx="152" cy="85" r="4"/><circle cx="164" cy="85" r="4"/><circle cx="176" cy="85" r="4"/>
+                        </g>
+                        <g fill="rgba(255,255,255,0.12)">
+                            <circle cx="176" cy="67" r="4"/><circle cx="188" cy="67" r="4"/><circle cx="188" cy="85" r="4"/>
+                        </g>
+                    </svg>
                 </div>
             </div>
         </section>
 
-        <section class="about">
-            <h2>About</h2>
-            <p>This site showcases personal projects and provides legal documentation for services.</p>
-            <p>To get in touch, join my <a href="https://discord.gg/RhmXqun9Vp" target="_blank" rel="noopener noreferrer">Discord server</a>.</p>
+        <!-- Capabilities -->
+        <section class="capabilities reveal" aria-label="What I build">
+            <div class="cap-grid">
+                <div class="cap">
+                    <span class="cap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></svg>
+                    </span>
+                    <div>
+                        <h3>Data-driven simulations</h3>
+                        <p>Interactive models built on real historical data that you can explore and change.</p>
+                    </div>
+                </div>
+                <div class="cap">
+                    <span class="cap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="12" rx="4"/><path d="M8 11v4M6 13h4"/><circle cx="16" cy="12" r="1"/><circle cx="18" cy="14" r="1"/></svg>
+                    </span>
+                    <div>
+                        <h3>Multiplayer web games</h3>
+                        <p>Browser games you can jump into with friends, with no download needed.</p>
+                    </div>
+                </div>
+                <div class="cap">
+                    <span class="cap-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+                    </span>
+                    <div>
+                        <h3>Discord bots</h3>
+                        <p>Tools that help communities run games, manage members and stay engaged.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="projects" id="projects">
+            <div class="section-head reveal">
+                <span class="eyebrow">Selected work</span>
+                <h2>Personal projects</h2>
+                <p>Things I've designed, built and shipped. Everything here is live and free to use.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card reveal">
+                    <div class="preview preview-fiscal" aria-hidden="true">
+                        <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+                            <defs>
+                                <linearGradient id="fb" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0" stop-color="#60a5fa"/>
+                                    <stop offset="1" stop-color="#3b82f6" stop-opacity="0.15"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="24" y="22" width="120" height="58" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+                            <text x="38" y="42" fill="#a6a6b8" font-family="ui-monospace,monospace" font-size="8">INCOME TAX · BASIC</text>
+                            <text x="38" y="64" fill="#f4f4f7" font-family="system-ui,sans-serif" font-size="18" font-weight="700">20%</text>
+                            <rect x="82" y="56" width="50" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="82" y="56" width="22" height="4" rx="2" fill="#60a5fa"/>
+                            <circle cx="104" cy="58" r="5" fill="#fff"/>
+                            <rect x="156" y="22" width="140" height="58" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+                            <text x="170" y="42" fill="#a6a6b8" font-family="ui-monospace,monospace" font-size="8">DEFICIT</text>
+                            <text x="170" y="64" fill="#f4f4f7" font-family="system-ui,sans-serif" font-size="18" font-weight="700">£87.3bn</text>
+                            <text x="252" y="64" fill="#a3e635" font-family="ui-monospace,monospace" font-size="9">-4.2%</text>
+                            <g fill="url(#fb)">
+                                <rect x="24" y="124" width="16" height="40" rx="3"/><rect x="46" y="114" width="16" height="50" rx="3"/>
+                                <rect x="68" y="120" width="16" height="44" rx="3"/><rect x="90" y="106" width="16" height="58" rx="3"/>
+                                <rect x="112" y="112" width="16" height="52" rx="3"/><rect x="134" y="100" width="16" height="64" rx="3"/>
+                                <rect x="156" y="104" width="16" height="60" rx="3"/><rect x="178" y="94" width="16" height="70" rx="3"/>
+                                <rect x="200" y="98" width="16" height="66" rx="3"/><rect x="222" y="90" width="16" height="74" rx="3"/>
+                                <rect x="244" y="94" width="16" height="70" rx="3"/><rect x="266" y="98" width="16" height="66" rx="3"/>
+                            </g>
+                            <polyline points="32,116 54,108 76,112 98,100 120,104 142,94 164,98 186,90 208,92 230,86 252,88 274,92" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="card-body">
+                        <ul class="tags"><li>web app</li><li>simulation</li><li>uk data</li></ul>
+                        <h3><a href="https://kevprice.github.io/fiscal-simulation-uk/" target="_blank" rel="noopener noreferrer">Fiscal Simulation UK</a></h3>
+                        <p>A fiscal simulator based on historical UK data where you can change tax rates, edit department budgets, and see the resulting impact on the country.</p>
+                        <a class="card-link" href="https://kevprice.github.io/fiscal-simulation-uk/" target="_blank" rel="noopener noreferrer" aria-label="Open Fiscal Simulation UK">Open simulator</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="preview preview-noun" aria-hidden="true">
+                        <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+                            <g font-family="system-ui,sans-serif" font-size="22" font-weight="800" text-anchor="middle" fill="#f4f4f7">
+                                <rect x="45" y="30" width="42" height="48" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/><text x="66" y="62">?</text>
+                                <rect x="95" y="30" width="42" height="48" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/><text x="116" y="62">?</text>
+                                <rect x="145" y="30" width="42" height="48" rx="10" fill="rgba(236,72,153,0.22)" stroke="rgba(236,72,153,0.7)"/><text x="166" y="62">?</text>
+                                <rect x="195" y="30" width="42" height="48" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/><text x="216" y="62">?</text>
+                                <rect x="245" y="30" width="42" height="48" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/><text x="266" y="62">?</text>
+                            </g>
+                            <g font-family="system-ui,sans-serif" font-size="11" font-weight="600">
+                                <rect x="45" y="100" width="64" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+                                <text x="77" y="116" text-anchor="middle" fill="#a6a6b8">Keys</text>
+                                <rect x="117" y="100" width="72" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+                                <text x="153" y="116" text-anchor="middle" fill="#a6a6b8">Concert</text>
+                                <rect x="197" y="100" width="64" height="24" rx="12" fill="rgba(236,72,153,0.2)" stroke="rgba(236,72,153,0.6)"/>
+                                <text x="229" y="116" text-anchor="middle" fill="#fbcfe8">Elton</text>
+                            </g>
+                            <text x="45" y="150" fill="#a6a6b8" font-family="ui-monospace,monospace" font-size="9">CLOSENESS</text>
+                            <rect x="110" y="143" width="177" height="8" rx="4" fill="rgba(255,255,255,0.08)"/>
+                            <rect x="110" y="143" width="140" height="8" rx="4" fill="#ec4899"/>
+                            <text x="287" y="166" text-anchor="end" fill="#fbcfe8" font-family="ui-monospace,monospace" font-size="9">guessing open</text>
+                        </svg>
+                    </div>
+                    <div class="card-body">
+                        <ul class="tags"><li>multiplayer</li><li>word game</li><li>browser</li></ul>
+                        <h3><a href="https://nounthewiser.kevprice.com/" target="_blank" rel="noopener noreferrer">Noun The Wiser</a></h3>
+                        <p>A multiplayer word game where players take turns giving clues to a secret noun. Each clue gets a closeness score, so you have to get close enough to open the guessing without giving it away.</p>
+                        <a class="card-link" href="https://nounthewiser.kevprice.com/" target="_blank" rel="noopener noreferrer" aria-label="Play Noun The Wiser">Play now</a>
+                    </div>
+                </article>
+
+                <article class="project-card wide reveal">
+                    <div class="preview preview-bots" aria-hidden="true">
+                        <svg viewBox="0 0 320 220" preserveAspectRatio="xMidYMid slice">
+                            <circle cx="40" cy="44" r="14" fill="#8b5cf6"/>
+                            <text x="64" y="40" fill="#f4f4f7" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Chronicle Manager</text>
+                            <rect x="180" y="30" width="28" height="13" rx="3" fill="#5865f2"/>
+                            <text x="194" y="40" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="8" font-weight="700">APP</text>
+                            <text x="64" y="56" fill="#a6a6b8" font-family="ui-monospace,monospace" font-size="10">/sheet show</text>
+                            <rect x="64" y="68" width="228" height="70" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+                            <rect x="64" y="68" width="3" height="70" fill="#8b5cf6"/>
+                            <g font-family="system-ui,sans-serif" font-size="10" fill="#a6a6b8">
+                                <text x="80" y="92">Strength</text><text x="80" y="110">Wits</text><text x="80" y="128">Humanity</text>
+                            </g>
+                            <g fill="#8b5cf6">
+                                <circle cx="180" cy="88" r="4.5"/><circle cx="194" cy="88" r="4.5"/><circle cx="208" cy="88" r="4.5"/>
+                                <circle cx="180" cy="106" r="4.5"/><circle cx="194" cy="106" r="4.5"/><circle cx="208" cy="106" r="4.5"/><circle cx="222" cy="106" r="4.5"/>
+                                <circle cx="180" cy="124" r="4.5"/><circle cx="194" cy="124" r="4.5"/><circle cx="208" cy="124" r="4.5"/><circle cx="222" cy="124" r="4.5"/><circle cx="236" cy="124" r="4.5"/><circle cx="250" cy="124" r="4.5"/><circle cx="264" cy="124" r="4.5"/>
+                            </g>
+                            <g fill="rgba(255,255,255,0.12)">
+                                <circle cx="222" cy="88" r="4.5"/><circle cx="236" cy="88" r="4.5"/><circle cx="236" cy="106" r="4.5"/><circle cx="278" cy="124" r="4.5"/>
+                            </g>
+                            <circle cx="40" cy="170" r="14" fill="#22d3ee" fill-opacity="0.85"/>
+                            <text x="64" y="166" fill="#f4f4f7" font-family="system-ui,sans-serif" font-size="12" font-weight="600">VTM-Cobweb</text>
+                            <rect x="64" y="176" width="190" height="26" rx="8" fill="rgba(34,211,238,0.1)" stroke="rgba(34,211,238,0.35)"/>
+                            <text x="76" y="193" fill="#a5f3fc" font-family="ui-monospace,monospace" font-size="10" font-style="italic">the walls are listening...</text>
+                        </svg>
+                    </div>
+                    <div class="card-body">
+                        <ul class="tags"><li>discord</li><li>community tools</li><li>ttrpg</li></ul>
+                        <h3>Discord Bots</h3>
+                        <p>Various Discord bots and utilities for community management and engagement.</p>
+                        <ul class="bot-list">
+                            <li>
+                                <a href="https://discord.com/discovery/applications/1575983949828587551" target="_blank" rel="noopener noreferrer">V20 VTM Chronicle Manager</a>
+                                <span>Set allowed rule books, sects, clans, merits and flaws, keep character sheets in Discord, generate NPCs and manage combat.</span>
+                            </li>
+                            <li>
+                                <a href="https://discord.com/discovery/applications/1515406224966025417" target="_blank" rel="noopener noreferrer">VTM-Cobweb</a>
+                                <span>Anonymous Malkavian Cobweb chat for V20 games, with a moderation queue for Storytellers.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About / contact -->
+        <section class="about" id="about">
+            <div class="about-panel reveal">
+                <div>
+                    <span class="eyebrow">About</span>
+                    <h2>Let's <span class="gradient-text">talk</span>.</h2>
+                    <p>This site showcases personal projects and provides legal documentation for services.</p>
+                    <p>To get in touch, join my Discord server.</p>
+                </div>
+                <div class="contact">
+                    <a href="https://discord.gg/RhmXqun9Vp" class="button button-primary" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.4C.6 9-.3 13.6.2 18.1a19.7 19.7 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14 14 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.6 19.6 0 0 0 6-3c.5-5.2-.9-9.8-3.5-13.7zM8 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>
+                        Join the Discord server
+                    </a>
+                    <small>discord.gg/RhmXqun9Vp</small>
+                </div>
+            </div>
         </section>
     </main>
 
@@ -58,10 +291,26 @@
         <div class="footer-content">
             <p>&copy; 2026 Kev Price Ltd - Company No. 16904235 (UK)</p>
             <p>
-                <a href="terms.html">Terms of Service</a> |
+                <a href="terms.html">Terms of Service</a> &middot;
                 <a href="privacy.html">Privacy Policy</a>
             </p>
         </div>
     </footer>
+
+    <script>
+        (function () {
+            var items = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) {
+                items.forEach(function (el) { el.classList.add('in'); });
+                return;
+            }
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+                });
+            }, { rootMargin: '0px 0px -8% 0px' });
+            items.forEach(function (el) { io.observe(el); });
+        })();
+    </script>
 </body>
 </html>
